@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+subjects.json
+users.json
+chroma_db/
